@@ -1,148 +1,118 @@
-<!doctype html><html lang="ru"><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ice Shot Deadeye • Путь лучницы</title>
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ледяной выстрел · Прокачка лучницы в PoE 2</title>
 <style>
-*{box-sizing:border-box}body{margin:0;color:#e8edf2;background:#090e14;font:16px/1.5 Arial,sans-serif;--gold:#e4bf82;--ice:#90deef;--line:#27323d;--dim:#a1afbe;color-scheme:dark}main,header,.hero,nav,footer{width:min(1160px,92%);margin:auto}header,nav,button,.row,footer,.tag{display:flex;align-items:center;gap:12px}header,.row,footer{justify-content:space-between}header{height:70px}button,a,input{font:inherit;color:inherit}button{border:none;background:none;cursor:pointer;padding:0;justify-content:center}button:hover,a:hover{color:white;background:#20313b}svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round;flex:none}.brand{display:flex;align-items:center;font: bold 20px Georgia;letter-spacing:2px;color:var(--gold);gap:12px}.brand svg{width:36px;height:42px}.brand span{border-left:1px solid #46515a;color:#aab8c5;font:14px Arial;letter-spacing:.3px;padding-left:16px}.small,small,footer{font-size:14px;color:var(--dim)}.hero{position:relative;background:linear-gradient(90deg,#050c12de,transparent 71%),url(ice.webp) center 46%/cover;border:1px solid #405363;border-radius:12px;overflow:hidden;padding:38px 44px}.tag{color:var(--gold);text-transform:uppercase;letter-spacing:2.4px;font-size:12px;font-weight:bold}.tag:before{content:'';width:30px;height:1px;background:currentColor}h1,h2,h3{font:normal 30px Georgia,serif;margin:0;color:#f2f4f6}h1{font-size:clamp(42px,5vw,72px);line-height:1.13;margin:12px 0 6px;letter-spacing:-2px;text-shadow:0 3px 15px #000}h1 span{color:#a7e7fa}.desc{color:#ccd7e0;font-size:17px}.progress{max-width:375px;margin-top:32px;font-size:14px}.track{height:5px;border-radius:8px;background:#34434d;margin-top:9px;overflow:hidden}.track div{background:var(--ice);height:100%;transition:.25s}b,strong{color:var(--ice)}nav{gap:26px;border-bottom:1px solid var(--line);overflow:auto;scrollbar-width:thin}nav button{white-space:nowrap;gap:9px;color:#a8b6c4;padding:22px 4px 18px;border-bottom:2px solid transparent}nav .on{color:var(--ice);border-color:currentColor}main{margin:26px auto 46px;display:grid;grid-template-columns:29% 1fr;gap:24px;align-items:start}article,aside,dialog{border:1px solid var(--line);border-radius:11px;background:#101720;overflow:hidden}aside{padding:9px}aside button{width:100%;padding:13px 15px;border-radius:7px;justify-content:start;text-align:left;color:#c5cfda;border:1px solid transparent;gap:15px}aside .on{background:#152c39;border-color:#376071;color:var(--ice)}.node{border:1px solid #43505e;border-radius:50%;width:32px;height:32px;display:grid;place-items:center;flex:none;font:15px Georgia;color:var(--dim)}.on .node,.done{border-color:var(--ice);color:var(--ice);background:#214354}.end{margin-left:auto;font-size:13px;color:var(--dim)}aside small{display:block;font-size:13px}article{padding:26px 30px}.kicker{color:var(--gold);letter-spacing:1.7px;font-size:12px;text-transform:uppercase;font-weight:bold;margin-bottom:6px}.count{color:var(--ice);font-size:14px;white-space:nowrap}p{color:#b4c1ce;margin:10px 0 20px}.task,.info{display:flex;gap:15px;padding:17px 0;border-top:1px solid var(--line);align-items:start}.task{cursor:pointer}.task:hover{color:var(--ice)}input[type=checkbox]{appearance:none;border:1px solid #627584;width:20px;height:20px;margin:2px 0;border-radius:5px;flex:none;display:grid;place-items:center;cursor:pointer}input:checked{background:var(--ice);border-color:var(--ice)}input:checked:after{content:'✓';color:#09212a;font-weight:bold}.task:has(:checked){color:#8199a6}.task:has(:checked) strong{text-decoration:line-through}strong{font-weight:600;color:inherit}.task small,.info small{display:block;margin-top:4px;font-size:15px}.info svg{color:var(--gold);margin-top:3px}.action{border:1px solid #41616e;padding:10px 16px;border-radius:6px;color:var(--ice);font-size:15px;margin-top:14px;background:#172b36}a{color:var(--ice);text-underline-offset:4px}footer{padding:22px 0;border-top:1px solid var(--line)}dialog{width:min(490px,94%);padding:24px;color:inherit;overflow:auto}dialog::backdrop{background:#03060ccd}dialog a{display:block;padding:11px 0}input[type=number]{background:#090f16;border:1px solid #405568;border-radius:6px;padding:10px;width:100%;margin-top:6px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:16px}.result{padding:18px;background:#152b37;margin-top:20px;border-radius:7px}h3{font-size:23px}.result b{font-size:26px}.bar{display:flex;gap:10px;flex-wrap:wrap}
-@media(max-width:950px){main{grid-template-columns:1fr}aside{display:flex;overflow:auto;scrollbar-width:thin}aside button{width:auto;white-space:nowrap}.end{display:none}nav{gap:18px}.hero{padding:28px}.progress{max-width:46%}}
-@media(max-width:620px){.hero{background:linear-gradient(0deg,#060d15 16%,#060d15cc 44%,transparent 80%),url(ice.webp) 82% top/auto 220px no-repeat,#060d15;padding:132px 18px 20px}.progress{max-width:none;margin-top:18px}.brand span{display:none}.brand{font-size:16px;gap:6px}header{height:58px}.desc{font-size:14px}h1{font-size:clamp(30px,8.6vw,42px);letter-spacing:-1px;margin:5px 0}.tag{font-size:11px}.fields{grid-template-columns:1fr}nav button{font-size:14px;padding:16px 2px}main{margin-top:16px;gap:14px}article{padding:18px}aside button{padding:8px;gap:8px}h2{font-size:25px}footer{flex-wrap:wrap}.row{flex-wrap:wrap}.task{gap:10px}aside{padding:5px}main>*{min-width:0}article{overflow-wrap:anywhere}}
+*{box-sizing:border-box}body{margin:0 auto;width:min(1240px,94%);background:#080e15;color:#edf4fc;font:16px/1.45 system-ui,sans-serif;--ice:#89e1f8;--gold:#ffcf80;--line:#283744;--dim:#aabbaC;--dim:#a4b7ca;color-scheme:dark}header{background:linear-gradient(90deg,#09121b 0%,#09121ba3 40%,transparent 75%),url(ice.webp) center 41%/cover;padding:28px 34px;border-radius:14px 14px 0 0;margin-top:22px;border:1px solid var(--line)}h1,h2{font:normal clamp(32px,4.2vw,56px)/1.2 Georgia;margin:7px 0}h2{font-size:26px;margin:0}small,.muted,footer{color:var(--dim);font-size:14px}small{display:block}b,a{color:var(--ice)}a{text-underline-offset:4px}button,input,select{font:inherit;color:inherit;accent-color:var(--ice)}button,select,input[type=number]{background:#152331;border:1px solid #35495c;border-radius:7px;padding:7px 11px}button,select,summary,input[type=range]{cursor:pointer}button:hover,button.active{background:#1b3947;color:var(--ice);border-color:#64bdd5}button:disabled{opacity:.42;cursor:default}summary{color:var(--ice)}.row,.control,footer{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.row,footer{justify-content:space-between}.panel,.control{background:#101923;border:1px solid var(--line);border-radius:13px;padding:22px;min-width:0}.control{padding:18px 24px;border-radius:0 0 14px 14px;gap:18px;border-top:0}.control input[type=number]{width:74px;font-size:21px;text-align:center;padding:3px;color:var(--ice);font-weight:bold}.control input[type=range]{flex:1;min-width:140px;width:100%}.control button{min-width:39px;font-size:20px;padding:4px}.control label{white-space:nowrap}main{display:grid;grid-template-columns:1.28fr 1fr;gap:18px;margin:18px 0;align-items:start}.eyebrow{font-size:12px;letter-spacing:2px;color:var(--gold);font-weight:650;text-transform:uppercase}.chart{position:relative;margin:16px 0 10px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:radial-gradient(ellipse at 50% 40%,#142c3e80,transparent 70%),radial-gradient(#253645 1px,transparent 1px) 0 0/24px 24px,#080f18}svg{display:block;width:100%;height:clamp(345px,34vw,440px);touch-action:none;cursor:grab}svg:active{cursor:grabbing}.zoom{position:absolute;top:10px;right:10px;display:flex;gap:4px}.zoom button{font-size:14px;background:#111e2a;padding:5px 10px}.stage{display:flex;gap:6px;margin-top:16px}.stage button{flex:1;font-size:14px;padding:6px 1px}.legend{display:flex;gap:15px;flex-wrap:wrap;font-size:13px;color:var(--dim)}.legend span:before{content:'●';color:var(--c);padding-right:5px}.focus{padding:15px 17px;border-radius:8px;background:#192934;border-left:3px solid var(--gold);margin:16px 0}.focus strong{display:block;margin:4px 0;font-size:18px}.gem{padding:14px 0 14px 30px;border-top:1px solid var(--line);position:relative}.gem:before{content:'';position:absolute;left:4px;top:21px;width:12px;height:12px;transform:rotate(45deg);background:linear-gradient(130deg,#d9ffff,#3c8aa9 55%,#143050);border:1px solid #91e8ff;box-shadow:0 0 10px #4ab6e43b}.gem a{text-decoration:none;font-weight:650;color:#edf4fc}.gem a:hover{text-decoration:underline}.gem p,details p{margin:6px 0;font-size:15px;color:#c2d0dc}.support{color:var(--ice);font-size:14px}.gem small{font-size:13px}.gem .row{gap:4px}.list button{display:flex;text-align:left;align-items:center;gap:10px;width:100%;padding:8px 0;border:none;border-bottom:1px solid var(--line);background:transparent;font-size:15px}.list button:hover{background:#152634}.list span{color:var(--gold);width:26px;text-align:center}.list small{margin-left:auto;white-space:nowrap}details{margin-top:14px}footer{margin:22px 0 35px}footer a{margin-right:15px}#up{color:var(--gold)}.next{font-size:14px;color:var(--ice)}.jump{display:flex;justify-content:space-between;gap:4px;flex-wrap:wrap;margin:15px 0}.jump button{font-size:14px;flex:1;padding:5px}.jump button.active{background:#214356}#note{margin:12px 0;color:#c9d6e1}#tree:fullscreen{background:#080f18}#tree:fullscreen svg{height:100vh}#tree:fullscreen #tip{display:block}#tip{display:none;position:absolute;bottom:15px;left:10px;background:#122334;padding:8px;pointer-events:none}
+@media(max-width:890px){main{grid-template-columns:1fr}.control input[type=range]{order:4;flex-basis:100%}.control{justify-content:space-between;gap:10px}header{background-position:63% 40%}.panel{padding:16px}}
+@media(max-width:580px){header{margin-top:10px;padding:75px 14px 14px;background:linear-gradient(0deg,#070e19 0%,#080d1680 58%,transparent),url(ice.webp) 83% 35%/cover}h1{font-size:31px}.control{padding:14px}.control label{font-size:14px}.control input[type=range]{order:0;flex-basis:100%}.panel{padding:14px}.legend{gap:8px;font-size:12px}.stage button{font-size:13px}.eyebrow{font-size:11px}h2{font-size:23px}main{gap:12px;margin:12px 0}.chart svg{height:320px}.zoom{top:5px;right:5px}.list button{font-size:14px}header small{color:#d4e4f0}}
 </style>
-<header><div class="brand"><svg viewBox="0 0 40 44"><path d="M20 2 37 22 20 42 3 22Z M20 2v40M9 10l22 24M31 10 9 34M8 16l12 6 12-6M8 28l12-6 12 6M16 8l4 4 4-4M16 36l4-4 4 4"/></svg>POE II<span>Путеводитель по билду</span></div><button class="small" onclick="document.querySelector('dialog').showModal()">Источники</button></header>
-<section class="hero"><div class="tag">Path of Exile 2 &nbsp; / &nbsp; Патч 1.0</div><h1>Ice Shot <span>Deadeye</span></h1><div class="desc">Охотница · Снайпер · Фарм валюты на Разломах</div><div class="progress"><div class="row">Прогресс прокачки <b id="percent"></b></div><div class="track"><div id="fill"></div></div></div></section>
-<nav></nav><main><aside></aside><article></article></main><footer><span id="save">Прогресс хранится в этом браузере</span><button onclick="resetGuide()">Сбросить прогресс</button></footer>
-<dialog><div class="row"><h3>Источники</h3><button onclick="this.closest('dialog').close()" aria-label="Закрыть">✕</button></div><p>Сборка для торговой лиги · 23.12.2026. Уровни актов ориентировочные. После обновления игры проверь требования камней.</p>
-<a href="https://mobalytics.gg/poe-2/builds/ice-shot-deadeye-leveling-guide">Fubgun · Прокачка и дерево</a><a href="https://mobalytics.gg/poe-2/builds/ice-shot-deadeye">Fubgun · Карты и экипировка</a><a href="https://poe2db.tw/ru/Ice_Shot">PoE2DB · Ледяной выстрел</a><a href="https://timesaver.gg/guides/poe-2/campaign-bonuses">TimeSaver · Награды за шесть актов</a><a href="https://exile.codex-wiki.com/guides/make-tons-of-divines-with-breach-poe-2-1-0">Path of Evening · Фарм Разломов</a></dialog>
+<header><div class="eyebrow">Path of Exile 2 &nbsp; / &nbsp; 1.0</div><h1>Ледяной выстрел</h1><small>Охотница · Снайпер · Лук</small></header>
+<div class="control"><label for="lv">Мой уровень</label><div class="row"><button id="minus" aria-label="На уровень ниже">−</button><input id="lv" type="number" min="1" max="100" value="1"><button id="plus" aria-label="На уровень выше">+</button></div><input id="range" aria-label="Уровень персонажа" type="range" min="1" max="100" value="1"><label for="bonus">Очки за задания</label><select id="bonus"></select></div>
+<main><section class="panel"><div class="row"><h2>Дерево пассивок</h2><b id="pts"></b></div>
+<div class="muted" style="margin-top:8px">Этапы по очкам · кампания</div><div class="stage" id="stages"></div>
+<div class="chart" id="tree"><svg id="map" aria-label="Маршрут пассивных умений от старта Охотницы"></svg><div class="zoom"><button id="out" aria-label="Уменьшить">−</button><button id="in" aria-label="Увеличить">+</button><button id="fit">Вписать</button><button id="full" aria-label="На весь экран">⛶</button></div><div id="tip"></div></div>
+<div class="legend"><span style="--c:#8deaff">По уровню</span><span style="--c:#ffcf80">Следующее</span><span style="--c:#62788b">Позже</span></div>
+<div class="focus" id="point" aria-live="polite"></div><small>«Вписать» показывает весь этап. Нажми на узел для подсказки. Перетаскивай схему, меняй масштаб кнопками. Числа обозначают порядок траты очков.</small>
+<details open><summary>Крупные узлы этапа</summary><div id="route" class="list"></div></details>
+<details><summary>Как посчитать очки</summary><p>За каждый уровень после первого получаешь одно очко. В поле «Очки за задания» укажи, сколько дополнительных очков комплектов оружия ты уже получил. Каждая книга даёт два. Для этого маршрута трать их в общем дереве. Восхождение считается отдельно.</p><p>Автооценка предполагает по четыре очка к концу каждого акта. Проверь число в игре и выбери его вручную, если оно отличается.</p></details>
+<details><summary>Восхождение Снайпера</summary><p>После каждого испытания бери очередную специализацию. Очки восхождения в схему выше не входят.</p><ol><li>Специализация на дальности полёта снарядов · Point Blank</li><li>Нескончаемые боеприпасы</li><li>Порывы ветра</li><li>Призрачный снайпер</li></ol></details>
+</section>
+<section class="panel" id="gems"><div class="row"><h2>Камни для лука</h2><b id="lvl"></b></div><div id="jumps" class="jump"></div><div id="action" class="focus"></div><div id="skills"></div><p id="up"></p><details><summary>Как улучшать камни</summary><p>Уровень персонажа открывает доступ к умению. Чтобы вырезать его, нужен неогранённый камень указанного ранга или выше. Для Вестника нужен камень духа. Поддержки добавляй по порядку, когда хватает гнёзд и характеристик.</p><p>Сначала повышай уровень основной атаки и Прицельного выстрела. Если не хватает маны, отложи улучшение вспомогательных умений. Дополнительные гнёзда в первую очередь открой у Прицельного выстрела, затем у Ледяного.</p></details></section></main>
+<footer><span id="save">Уровень сохраняется в этом браузере</span><div><a href="https://guides.craftman.dev/poe2/1.0/builds/ice-shot-deadeye/" target="_blank">Дерево aer0</a><a href="https://poe2db.tw/ru/Skill_Gems" target="_blank">PoE2DB</a><a href="https://mobalytics.gg/poe-2/builds/ice-shot-deadeye-leveling-guide" target="_blank">Связки Fubgun</a></div></footer>
 <script>
-const $=s=>document.querySelector(s),icons=['M4 20 20 4M13 4h7v7M4 15v5h5M4 10V4h6M14 20h6v-6','M12 5v4M5 15v-4h14v4M12 9v8M10 2h4v4h-4zM2 15h6v6H2zM16 15h6v6h-6zM10 17h4v5h-4z','M3 9l5-6h8l5 6-9 12zM3 9h18M8 9l4-6 4 6-4 12z','M12 2l9 4v6q-1 6-9 10-8-4-9-10V6zM12 6v11M7 9h10','M3 5l6-3 6 3 6-3v17l-6 3-6-3-6 3zM9 2v17M15 5v17','M4 2h16v20H4zM8 6h8v3H8zM8 13h1m3 0h1m3 0h.1M8 17h1m3 0h1m3 0h.1'],icon=i=>'<svg viewBox="0 0 24 24"><path d="'+icons[i]+'"/></svg>',tabs=['Прокачка','Дерево','Камни','Экипировка','Атлас и фарм','Калькулятор']
-const stages=[
-['Акт I','1–13','Первые шаги','Начни со Стрелы молнии. Против одиночных целей ставь 3–4 громоотвода рядом с врагом и стреляй в него.',
-'Создай Охотницу и возьми лук|Выбери Стрелу молнии (Lightning Arrow). При первой возможности добавь Громоотвод (Lightning Rod).',
-'Убей Пожирателя и Бейру|Забери камень поддержки и +10% к сопротивлению холоду. Первой поддержкой возьми Возбуждение.',
-'Подготовься к Ржавому королю|В Грелвуде победи Areagne ради камня поддержки. К 5-му уровню найди короткий лук в Красной долине.',
-'Собери четыре очка пассивных умений|Победи Crowbell на охотничьих угодьях и верни Уне лютню с ферм Огама. Используй обе книги.',
-'Получи 30 духа и 20 здоровья|Во Фрейторне заверши ритуалы и убей Короля в туманах. В поместье Огама найди Кандлемасса. Используй оба трофея.',
-'Победи графа Геонора|Надень кольцо с сопротивлением холоду. Обнови флаконы у торговца перед боем.'],
-['Акт II','14–27','Переход на лёд','Для Ледяного выстрела нужны 14-й уровень, 28 ловкости и неогранённый камень умения 5-го уровня. Пока их нет, продолжай играть через молнии.',
-'Перейди на Ледяной выстрел|Проверь урон на обычной группе врагов. Для боссов добавь Прицельный выстрел и Очередь по мере открытия.',
-'Собери две реликвии|В Кетхе убей Кабалу ради двух очков и найди реликвию клана у обычных врагов. Вторую возьми в Костяных ямах. Отнеси обе к алтарю в Долине титанов.',
-'Пройди испытание Сехем|Выбери Снайпера и усиление снарядов вблизи. Подробности во вкладке «Дерево».',
-'Закончи Дешар|Верни последнее письмо Шамбрин за два очка. В Шпилях Дешара активируй святилище сестёр Гарухан ради +10% к сопротивлению молнии.',
-'Победи Джаманру|Запасись сопротивлением молнии. Заряжай Прицельный выстрел только в безопасное окно.'],
-['Акт III','28–41','Метка и заморозка','Освой комбинацию на боссах и проверь назначение умений комплектам оружия.',
-'Победи Могучего Серебряного Кулака|В руинах джунглей забери два очка. С 31-го уровня настрой второй комплект под метку.',
-'Собери постоянные бонусы|В Механизме Джикани победи Чернопаста за +10% к огню. На болоте Азак убей Игнагдук и используй награду за 30 духа.',
-'Пройди испытание Хаоса|Возьми Endless Munitions. При нехватке урона сначала обнови лук.',
-'Принеси жертву в Аггорате|Используй жертвенное сердце у алтаря за два очка. Затем победи Дориани.'],
-['Акт IV','42–51','Острова и испытания','Проверь защиту после смены вещей. Сохраняй скорость на сапогах.',
-'Заверши задание в Journey’s End|Победи Омнифобию в тумане и вернись к Туджену за двумя очками.',
-'Верни серебряную монету Навали|Победи Белого Яму. В Залах мёртвых забери два очка и пройди испытания татуировок.',
-'Зайди в заброшенную тюрьму|Найди ключ от часовни и статую Богини правосудия. Выбери восстановление здоровья от флаконов.',
-'Заверши сюжет островов|Проверь четыре очка акта и обнови флаконы на 50-м уровне.'],
-['Акт V','52–59','Последний запас духа','Проверь максимум духа до его резервирования.',
-'Осмотри водяное колесо в The Cisterns|Уничтожь гнёзда и используй загадочный флакон ради 5% максимума здоровья.',
-'Забери книги в Grand Arena и Den of Pleasure|Заверши Dear Veronica и победи Армандо. Используй обе книги за четыре очка.',
-'Зачисти Blighted Crypt|Разрушь сердце, победи Blighted Revulsion и используй череп. Теперь от кампании должно быть 100 духа.'],
-['Акт VI','60–65','Выход на карты','Перед Атласом проверь все шесть актов и собери пропущенные награды.',
-'Заверши сон Орианы|После победы над Орианой дождись книги с двумя очками. Она может появиться с задержкой.',
-'Победи Зверя|В Nexus of Nightmare проверь вторую книгу. Если её нет, поговори с Дориани в убежище Зиккурата.',
-'Проверь персонажа|За кампанию доступны 24 очка для комплектов оружия. Подними сопротивления огню, холоду и молнии до 75%.'],
-['Первые карты','66–80','Подготовка Атласа','Выбирай карты, которые можешь стабильно закрывать без смертей.',
-'Обнови лук и колчан|Сравни урон Ледяного выстрела до и после замены с одинаковыми усилениями.',
-'Пройди третье восхождение|Возьми Gathering Winds. Проверь скорость зачистки на знакомой карте.',
-'Открой Разломы|Зачисти соседние с монастырём Хранителей карты. Начни с левой ветки дерева Разломов.'],
-['Фарм валюты','81–94','Стабильный доход','Сравнивай серии карт с одинаковыми условиями и учитывай время торговли.',
-'Заверши восхождение|После четвёртого испытания выбери Mirage Deadeye.',
-'Пройди десять карт с Разломами|Запиши стоимость скрижалей, карт и проданной добычи в калькулятор.',
-'Сравни с серией Разломов и Сущностей|Оставь вариант с большей чистой прибылью за час.'],
-['Финальная сборка','95–100','Путь к сотому уровню','Для набора опыта сократи число смертей. Откажись от опасных сочетаний свойств карт.',
-'Улучши слабые места защиты|Доведи сопротивление хаосу до 30–50% и проверь запас здоровья и уклонение.',
-'Проверь редкость предметов|Примерь комплект с повышенной редкостью. Сохрани его, только если прибыль за час выросла.',
-'Достигни 100-го уровня|Сохрани лучшую серию в журнале калькулятора и сравни её с первым замером.']]
+const $=id=>document.getElementById(id)
+const points=[[0,319,184]], names=[["Отточенные инстинкты","Honed Instincts"],["Жестокие раны","Vile Wounds"],["Первобытное раздирание","Primal Sundering"],["Подчинение стихий","Harness the Elements"],["Скорость побега","Escape Velocity"],["Слепящий удар","Blinding Strike"],["Быстрая последовательность","Agile Succession"],["Штормовая волна","Storm Swell"],["Град","Hail"],["Катализ","Catalysis"],["Увечащий удар","Maiming Strike"],["Ускорение","Acceleration"],["Обречённый на страдания","Marked for Sickness"],["Метка смерти","Marked for Death"],["Пушистое оперение","Feathered Fletching"],["Грядущее бедствие","Coming Calamity"],["Глубокая заморозка","Deep Freeze"],["Кошачья ловкость","Catlike Agility"],["Быстрота","Blur"],["Бегущий за ветром","Kite Runner"]]
+function path(parent,s){for(let pair of s.split(' ')){points.push([parent,...pair.split(',').map(Number)]);parent=points.length-1}}
+path(0,'384,182 443,200 514,177 566,216 621,248 717,318 757,370 859,407 972,448 1070,618 1239,716 1193,746 1156,767 1174,819 1136,848 1089,842')
+path(11,'1410,814 1396,501 1335,443 1341,368 1396,337')
+path(17,'1550,847 1592,797')
+path(21,'1450,368 1518,337 1538,255 1412,0 1220,0 1192,-105 1257,-155 1280,-241 1366,-155')
+path(28,'1256,-34 1307,-52 1325,-111')
+path(27,'1772,0 1999,0 1999,-143 1901,-191 1821,-168')
+path(37,'1938,61 1868,32 1884,93')
+path(17,'1682,973 1798,1038 1753,1128 1747,1221')
+path(45,'2118,1223 2152,1164 2219,1130 2214,1056')
+path(48,'2382,1375 2222,1536 2125,1569 2107,1600 2072,1559')
+path(53,'2045,1713 1858,1899 1945,1986 2004,2045 1993,2006 2063,1986')
+path(60,'2063,2104')
+path(52,'2457,1080 2553,1106 2801,1010 2813,1055 2975,1219')
+path(64,'2546,755 2582,810 2613,864 2613,948')
+path(69,'2605,533 2646,566 2725,626 2704,699')
+path(10,'875,617 799,592 723,563 661,542 622,490 526,417 471,384 411,359')
+path(21,'1396,415')
+path(38,'1999,-249 1999,-468 1819,-578 1925,-727 1887,-864 1928,-875 1968,-886 1979,-929')
+const notable=[5,7,16,21,23,32,35,40,43,47,51,56,62,63,67,72,76,80,82,92]
 
-const groups=[stages,[
-['Старт','1–14','Лук и снаряды','Иди от старта Охотницы к ближайшим группам урона снарядов и атак луком.',
-'Основной путь|Выбирай ловкость на проходных узлах. Перед переходом на лёд проверь 28 ловкости. При нехватке силы для поддержек смени один проходной атрибут.',
-'Общий урон|Бонусы к атакам луком и снарядам работают до и после смены стихии. Узлы только для молнии оставь в стороне.'],
-['Первое восхождение','15–30','Урон вблизи','Сначала возьми узлы урона атак, затем скорость атаки и стихийный урон.',
-'Первые два очка восхождения|Projectile Proximity Specialisation. Выбери Point Blank для стрельбы с короткой дистанции по замороженной цели.',
-'Проверка защиты|Если не успеваешь выйти из атаки, возьми ближайшие узлы уклонения. Старайся не тратить очки на характеристики, которые уже даёт экипировка.'],
-['Два комплекта','31–41','Ветка метки','К этому этапу можно собрать 10 очков комплектов оружия. В меню подробностей умений выбери нужный комплект.',
-'Комплект I · атаки|Назначь все умения, кроме Freezing Mark. Специализированные очки направь в урон лука и снарядов.',
-'Комплект II · метка|Назначь только Freezing Mark. Выдели очки второго комплекта на группу усиления меток внизу дерева. Проверь переключение выстрелом после метки.',
-'Второе восхождение|Endless Munitions даёт дополнительный снаряд.'],
-['Защита','42–59','Подготовка к картам','Чередуй урон и уклонение. Сохрани очки на дорогу к группе усиления колчана.',
-'Проверка колчана|Если на колчане есть скорость снарядов, запланируй Feathered Fletching.',
-'Смена предметов|Верни лишние очки характеристик после покупки пояса с силой или амулета с атрибутами. Проверь требования всех поддержек.'],
-['Карты','60–80','Скорость зачистки','Сверяйся с вариантом дерева для первых карт, рассчитанным примерно на 75-й уровень.',
-'Третье восхождение|Gathering Winds. После испытания проверь скорость перемещения в бою.',
-'Развилка|При частых смертях сначала заполни группы уклонения и отражения ударов (Deflection). При стабильной защите выбирай бонусы колчана и атаки.'],
-['Эндгейм','81–100','Финальные очки','Сначала заверши ключевые группы, затем оцени гнёзда самоцветов.',
-'Четвёртое восхождение|Mirage Deadeye. Сравни результат на боссе карты.',
-'Самоцветы|Ищи сочетания скорости атаки, урона снарядов, скорости движения и усиления свойств колчана. Оцени, сколько проходных очков стоит каждое гнездо.',
-'Последние уровни|Вариант Uber Endgame рассчитан на дорогие предметы. Сверяй доступные атрибуты и защиту перед переносом очков.']],
-[
-['Молния','1–13','Стартовые связки','Добавляй поддержки слева направо по мере получения гнёзд.',
-'Стрела молнии · Lightning Arrow|Возбуждение (Innervate) + Стихийное оружие I (Elemental Armament I). Стреляй по группам.',
-'Громоотвод · Lightning Rod|Концентрированная область (Concentrated Area) + Стихийное оружие I. На боссе временно перенеси сюда вторую поддержку со Стрелы молнии, если есть только одна копия.',
-'Морозная бомба · Frost Bomb|Дополнительный урон в первом акте. Убери, когда для прокачки начнёт не хватать интеллекта.'],
-['Лёд','С 14-го уровня','Зачистка и заморозка','Основа доступна с 14-го уровня. Добавляй остальные умения и ранги по мере открытия.',
-'Ледяной выстрел · Ice Shot|Стихийное оружие + Тяжёлые снаряды (Heavy Projectiles). Добавь Разветвление (Fork) для больших групп. На картах используй вторые ранги первых двух поддержек и Ice Bite II (укус льда).',
-'Вестник льда · Herald of Ice|Активируй при достаточном запасе духа. Добивай замороженных врагов, чтобы взрывы задевали соседние группы.',
-'Замораживающая метка · Freezing Mark|Обновляй её на сильных врагах. Когда откроются поддержки 5-го ранга, добавь Charged Mark (заряженная метка).'],
-['Боссы','Комбинация','Прицельный выстрел','Дождись заморозки. До неё продолжай стрелять Ледяным выстрелом.',
-'Подготовка|Поставь Вихрь стрел (Tornado Shot) поверх босса, если умение открыто. Активируй стрелы с ледяными наконечниками (Ice-Tipped Arrows) и наложи метку.',
-'Очередь · Barrage|После заморозки нажми Очередь и сразу начни заряжать Прицельный выстрел (Snipe). Отпусти в момент идеального попадания.',
-'Поддержки Snipe для карт|Стихийное оружие II, Концентрированная область, Концентрация стихий (Elemental Focus), Окно возможностей II (Window of Opportunity), Тяжёлые снаряды II. Если сложно попасть в окно, убери Window of Opportunity.',
-'Приоритет улучшений|Сначала добавляй гнёзда Прицельному выстрелу, затем Ледяному. Качество сначала подними метке и Вестнику льда.']],
-[
-['Без торговли','Кампания','Вещи с земли','Проверяй торговцев каждые несколько уровней. Сравнивай предметы с одинаковыми активными эффектами.',
-'Лук и колчан|Ищи высокий физический урон и добавленный урон к атакам. Улучшай обычную основу сферой превращения и сферой усиления, если остался свободный модификатор.',
-'Сапоги и флаконы|Сохраняй скорость передвижения даже на синей паре. Проверяй флаконы на уровнях 10, 16, 23, 30, 40, 50 и 60.',
-'Броня и кольца|Здоровье и сопротивления важнее редкости вещи. Держи запасные кольца под стихии боссов.'],
-['Малый бюджет','Первые карты','Первые покупки','Если умираешь, вначале закрой сопротивления. В остальных случаях начни с лука.',
-'Защита|75% огня, холода и молнии. Бери нагрудник с высоким уклонением, пояс с силой и здоровьем. На кольцах добери недостающие сопротивления.',
-'Урон|Сравни три лука по приросту урона за цену. На колчане ищи добавленный урон, скорость атаки и скорость снарядов.',
-'Окупаемость|Раздели цену покупки на текущую прибыль в час. Если ради небольшого прироста придётся фармить весь вечер, проверь более дешёвый слот.'],
-['Высокий бюджет','Эндгейм','Точечные улучшения','Меняй по одному предмету и сравнивай одинаковые серии карт.',
-'Амулет и колчан|Рассмотри амулет с +3 к уровням умений снарядов. До покупки проверь расход маны и требования камней. Усиль колчан через пассивные умения.',
-'Редкость предметов|Ориентир около 100% при достаточном уроне и защите. Сравни прибыль за час до и после смены вещей.',
-'Защита от хаоса|Ориентир 30–50%. При частых смертях сначала верни защитные свойства.']],
-[
-['Разломы','Дерево Атласа','Настройка Разломов','Начни с карт вокруг Monastery of the Keepers, чтобы получить очки механики Breach.',
-'Левая ветка|Сначала Moment of Risk ради четырёх редких врагов. Затем возьми 30% эффективности редких монстров Разлома.',
-'Центральная ветка|Увеличь частоту ульев, число волн и доступность умений Айлит.',
-'Правая ветка|Вложи очки в награды валютой и амулетами. Ветку Vruun оставь на потом.'],
-['Серия карт','Разломы и Сущности','Маршрут одной серии','Подготовь десять карт близкой сложности. Запусти отсчёт с покупки расходников.',
-'Камни пути|Выбирай эффективность монстров и редкость. Переходи на шесть свойств, когда стабильно переживаешь такие карты.',
-'Скрижали|При доступных трёх слотах поставь Wraeclast Besieged и две редкие скрижали Разлома с эффективностью. Проверь стоимость до запуска.',
-'На карте|Иди вдоль расширяющегося края Разлома. Вернись в центр за редкими монстрами. В ульях защищай Айлит, начиная со щита.',
-'Продажа|Продай катализаторы и Сущности партиями. Сравни прибыль с контрольной серией без Сущностей. Учитывай только проданную добычу.'],
-['Босс Разлома','Xesht','Когда идти на босса','Этот маршрут сильнее зависит от редких наград. Веди отдельную серию для боссов.',
-'Доступ|Используй камни Разлома для крепостей улья. Убей боссов центральной колонии и забери Breachlord Sac.',
-'Бой|Отнеси Sac в монастырь. Поддерживай Вихрь стрел и жди безопасного окна для Очереди и Прицельного выстрела.',
-'Сравнение|В затраты включи рыночную стоимость собственных ключей. Посчитай доход с самой дорогой продажей и без неё.']],[['Новая серия','Доход за час'],['Журнал','Сравнение серий']]]
-let state={t:0,sel:[0,0,0,0,0,0],checks:{},log:[],vals:[]}
-try{Object.assign(state,JSON.parse(localStorage.iceguide||'{}'))}catch{}
-function save(){try{localStorage.iceguide=JSON.stringify(state)}catch{$('#save').textContent='Хранилище браузера недоступно'}}
-const count=i=>stages[i].slice(4).filter((_,j)=>state.checks[i+'-'+j]).length
-function update(){
-let total=0,n=0;stages.forEach((s,i)=>{total+=s.length-4;n+=count(i)})
-$('#percent').textContent=Math.round(100*n/total)+'%';$('#fill').style.width=100*n/total+'%'
-if(!state.t){let i=state.sel[0];$('.count').textContent=count(i)+' из '+(stages[i].length-4);document.querySelectorAll('.end').forEach((el,k)=>{el.textContent=count(k)+'/'+(stages[k].length-4);el.parentElement.querySelector('.node').classList.toggle('done',count(k)==stages[k].length-4)})}
-save()}
-function go(t,i){state.t=t;if(i!=null)state.sel[t]=i;render();if($('nav').getBoundingClientRect().top<0)$('nav').scrollIntoView()}
-function render(){
-let t=state.t,i=state.sel[t],list=groups[t],s=list[i]
-$('nav').innerHTML=tabs.map((x,j)=>'<button class="'+(t==j?'on':'')+'" onclick="go('+j+')">'+icon(j)+x+'</button>').join('')
-$('aside').innerHTML=list.map(([x,y],j)=>'<button class="'+(i==j?'on':'')+'" onclick="go('+t+','+j+')"><span class="node">'+(t?icon(t):['I','II','III','IV','V','VI','VII','VIII','IX'][j])+'</span><span>'+x+'<small>'+(t?'':'Уровни ')+y+'</small></span>'+(!t?'<span class="end"></span>':'')+'</button>').join('')
-if(t===5)calc(i);else{
-$('article').innerHTML='<div class="kicker">'+s[0]+' &nbsp; / &nbsp; '+(!t?'Уровни ':'')+s[1]+'</div><div class="row"><h2>'+s[2]+'</h2><span class="count"></span></div><p>'+s[3]+'</p>'+s.slice(4).map((v,j)=>{let [a,b]=v.split('|'),k=i+'-'+j,content='<span><strong>'+a+'</strong><small>'+b+'</small></span>';return t?'<div class="info">'+icon(t)+content+'</div>':'<label class="task"><input type="checkbox" '+(state.checks[k]?'checked':'')+' onchange="state.checks[\''+k+'\']=this.checked;update()">'+content+'</label>'}).join('')+'<div class="bar">'+(i+1<list.length?'<button class="action" onclick="go('+t+','+(i+1)+')">Далее · '+list[i+1][0]+'</button>':'<button class="action" onclick="go('+(t+1)+')">'+tabs[t+1]+'</button>')+(t==1?'<a class="action" href="'+document.querySelectorAll('dialog a')[+(i>=4)].href+'#passive-tree" target="_blank">Дерево Fubgun · Passive Tree</a>':'')+'</div>'}
-update();for(let key of ['nav','aside']){let el=$(key+' .on');el.parentElement.scrollLeft=el.offsetLeft-el.parentElement.offsetLeft-12}}
-function resetGuide(){if(confirm('Сбросить все отметки прокачки? Журнал фарма сохранится.')){state.checks={};go(0,0)}}
-const fmt=x=>x.toLocaleString('ru-RU',{maximumFractionDigits:3})
-function calc(i){let el=$('article');if(i){el.innerHTML='<h2>Журнал фарма</h2><p>Серии отсортированы по чистой прибыли за час.</p>'+([...state.log].sort((a,b)=>b.rate-a.rate).map(x=>'<div class="info"><span style="flex:1"><strong>'+x.name+'</strong><small>'+x.date+' · Карт '+x.maps+' · '+x.min+' мин · Чистыми '+fmt(x.net)+' div</small><b>'+fmt(x.rate)+' div/ч</b></span><button aria-label="Удалить серию" onclick="removeEntry('+x.id+')">Удалить</button></div>').join('')||'<p>Сохрани первую серию в калькуляторе.</p>')+'<button class="action" onclick="go(5,0)">Новая серия</button>';return}
-el.innerHTML='<h2>Прибыль за час</h2><p>Введи суммы за всю серию в божественных сферах (div). Время включает подготовку и торговлю.</p><form><div class="fields"><label>Стратегия<select style="width:100%;padding:11px;border-radius:6px;margin-top:6px;background:#0a1018;font:inherit"><option>Разломы</option><option>Разломы и Сущности</option><option>Xesht</option><option>Другая</option></select></label>'+['Количество карт или боёв','Время, мин','Валюта с карт, div','Выручка от продаж, div','Все затраты, div'].map((l,k)=>'<label>'+l+'<input type="number" step="'+(k?'any':1)+'" min="'+(k<2?1:0)+'" required value="'+(state.vals[k]??[10,60,0,0,0][k])+'"></label>').join('')+'</div><div class="result" aria-live="polite"></div><button class="action">Сохранить серию</button></form>'
-let f=$('form'),entry; $('select').selectedIndex=state.strategy||0
-function compute(){let v=[...f.querySelectorAll('input')].map(e=>e.valueAsNumber);if(!f.checkValidity()){$('.result').textContent='Заполни все поля. Укажи минимум одну минуту и одну карту.';return}state.vals=v;state.strategy=$('select').selectedIndex;save();let [maps,min,c,s,e]=v,net=c+s-e,rate=net*60/min;entry={maps,min,net,rate,name:$('select').value};$('.result').innerHTML='<b>'+fmt(rate)+' div/ч</b><br>Чистыми '+fmt(net)+' div · За карту или бой '+fmt(net/maps)+' div<br><small>Валюта и продажи за вычетом затрат</small>'}
-f.oninput=compute;compute();f.onsubmit=e=>{e.preventDefault();compute();state.log.push({...entry,date:new Date().toLocaleDateString('ru'),id:Date.now()});state.vals=[];go(5,1)}}
-function removeEntry(id){if(confirm('Удалить эту серию?')){state.log=state.log.filter(x=>x.id!==id);render()}}
-document.querySelectorAll('dialog a').forEach(a=>a.target='_blank')
-render()
+const end=[23,51,76,93],start=[1,24,52,77],thresholds=[1,6,10,14,22,31,41]
+let lv=1,bonus='auto',budget,stage,selected,box,drag
+try{lv=Number(localStorage.bowLevel)||1;bonus=localStorage.bowBonus||'auto'}catch{}
+$('bonus').innerHTML='<option value="auto">Авто</option>'+Array.from({length:13},(_,i)=>'<option value="'+2*i+'">+'+2*i+'</option>').join('')
+$('bonus').value=bonus
+function auto(){return [14,28,42,52,60,66].filter(x=>lv>=x).length*4}
+function update(value){
+ lv=Math.max(1,Math.min(100,Math.round(Number(value)||1)))
+ $('lv').value=$('range').value=lv
+ $('minus').disabled=lv===1;$('plus').disabled=lv===100
+ $('bonus').options[0].text='Авто (+'+auto()+')'
+ budget=lv-1+(bonus==='auto'?auto():+bonus)
+ stage=budget>=76?3:budget>=51?2:budget>=23?1:0
+ $('pts').textContent=budget+' очк'+(budget%10===1&&budget%100!==11?'о':budget%10>=2&&budget%10<=4&&!(budget%100>=12&&budget%100<=14)?'а':'ов')
+ try{localStorage.bowLevel=lv;localStorage.bowBonus=bonus}catch{$('save').textContent='Хранилище браузера недоступно'}
+ showStage(stage);gems()
+}
+function showStage(i){
+ stage=i;selected=Math.min(end[i],Math.max(start[i],budget+1))
+ $('stages').innerHTML=end.map((e,j)=>'<button aria-label="Очки '+start[j]+'–'+e+'" class="'+(j===i?'active':'')+'" onclick="showStage('+j+')">'+start[j]+'–'+e+'</button>').join('')
+ $('route').innerHTML=notable.map((v,j)=>v>=start[i]&&v<=end[i]?'<button onclick="focusPoint('+v+')"><span>'+v+'</span>'+names[j][0]+'<small>'+(v<=budget?'✓': 'ещё '+(v-budget))+'</small></button>':'').join('')
+ draw();fit();if(i>0||innerWidth<580)focusPoint(selected)
+}
+function focusPoint(v){selected=v;draw();let [,x,y]=points[v],[,a,b]=points[points[v][0]],w=innerWidth<580?500:680;box=[(x+a-w)/2,(y+b-520)/2,w,520];view()}
+function draw(){
+ let arr=points.slice(0,end[stage]+1),lines='',dots=''
+ arr.forEach(([p,x,y],i)=>{
+ let [,px,py]=points[p],n=notable.indexOf(i),major=n>=0||!i||[68,85,93].includes(i),color=i<=budget?'#84e1f9':i===budget+1?'#ffcd79':'#63788d',r=major?24:15
+ if(i)lines+='<line x1="'+px+'" y1="'+py+'" x2="'+x+'" y2="'+y+'" stroke="'+color+'" stroke-width="6" opacity=".8"/>'
+ dots+='<g data-i="'+i+'" transform="translate('+x+' '+y+')" style="cursor:pointer"><title>'+(i?i+' · '+(n>=0?names[n][0]:major?'Гнездо самоцвета':'Проходной узел'):'Охотница')+'</title><circle r="'+(r+6)+'" fill="transparent" stroke="'+(i===selected?'white':major?color:'none')+'" stroke-width="2"/><circle r="'+r+'" fill="'+(i<=budget||i===budget+1?color:'#142333')+'" stroke="'+color+'" stroke-width="3"/><text text-anchor="middle" y="1" dominant-baseline="central" font-size="'+(major?24:19)+'" font-weight="700" fill="'+(i<=budget||i===budget+1?'#071421':'#d8e6f4')+'">'+(i||'◆')+'</text></g>'
+ })
+ $('map').innerHTML=lines+dots
+ let i=selected,j=notable.indexOf(i),parent=points[i][0],next=notable.find(v=>v>=i),name=!i?'Старт Охотницы':j>=0?names[j][0]:[68,85,93].includes(i)?'Гнездо самоцвета':'Проходной узел'
+ let title=(i?'Очко '+i+' · ':'')+name
+ let detail=!i?'Начни от ромба и двигайся по цифрам.':(parent?'От узла №'+parent:'От старта Охотницы')+(parent!==i-1?' начни новую ветку.':' продолжай по линии.')+(j>=0?' '+names[j][1]+'.':next&&![68,85,93].includes(i)?' Цель — '+names[notable.indexOf(next)][0]+' (№'+next+').':'')
+ $('point').innerHTML='<div class="eyebrow">'+(i===budget+1?'Следующее очко':i<=budget?'Доступно на этом уровне':'До узла ещё '+(i-budget))+'</div><strong>'+title+'</strong>'+detail+(budget>=93?'<p>Маршрут кампании завершён. Остаётся '+(budget-93)+' очк. сверх схемы. <a target="_blank" href="https://mobalytics.gg/poe-2/builds/ice-shot-deadeye">Отдельное дерево для карт</a> требует перераспределения.</p>':'')+'<div class="row" style="margin-top:10px"><button '+(i<=1?'disabled':'')+' onclick="step(-1)">Назад</button><button onclick="update(lv)">К моему очку</button><button '+(i===93?'disabled':'')+' onclick="step(1)">Далее</button></div>'
+ $('tip').textContent=title
+}
+function step(d){let v=selected+d;if(v>end[stage]||v<start[stage])showStage(end.findIndex(x=>x>=v));focusPoint(v)}
+function view(){$('map').setAttribute('viewBox',box.join(' '))}
+function fit(){let a=points.slice(0,end[stage]+1),xs=a.map(q=>q[1]),ys=a.map(q=>q[2]),x=Math.min(...xs),y=Math.min(...ys);box=[x-65,y-105,Math.max(...xs)-x+130,Math.max(...ys)-y+175];view()}
+function zoom(f){if(box[2]*f<220||box[2]*f>5500)return;let [x,y,w,h]=box;box=[x+w*(1-f)/2,y+h*(1-f)/2,w*f,h*f];view()}
+$('map').onpointerdown=e=>{drag=[e.clientX,e.clientY,...box,e.target.closest('g')?.dataset.i];$('map').setPointerCapture(e.pointerId)}
+$('map').onpointermove=e=>{if(!drag)return;let [x,y,a,b,w,h]=drag,k=Math.max(w/$('map').clientWidth,h/$('map').clientHeight);box=[a+(x-e.clientX)*k,b+(y-e.clientY)*k,w,h];view()}
+$('map').onpointerup=e=>{if(drag&&drag[6]!=null&&Math.hypot(e.clientX-drag[0],e.clientY-drag[1])<6){selected=+drag[6];draw()}drag=null}
+$('map').onpointercancel=()=>drag=null
+$('out').onclick=()=>zoom(1.4);$('in').onclick=()=>zoom(.7);$('fit').onclick=fit
+$('full').onclick=()=>document.fullscreenElement?document.exitFullscreen():$('tree').requestFullscreen()
+if(!document.fullscreenEnabled)$('full').hidden=true
+$('bonus').onchange=e=>{bonus=e.target.value;update(lv)}
+$('lv').onchange=e=>update(e.target.value);$('range').oninput=e=>update(e.target.value)
+$('minus').onclick=()=>update(lv-1);$('plus').onclick=()=>update(lv+1)
+function gems(){
+ let idx=thresholds.filter(v=>v<=lv).length-1
+ let actions=['Возьми Стрелу молнии','Добавь Прицельный выстрел','Подготовь Вестника льда','Замени Стрелу молнии на Ледяной выстрел','Добавь Морозную метку','Добавь Льдистые стрелы','Стреляй через Вихрь стрел']
+ $('lvl').textContent='Ур. '+lv
+ $('jumps').innerHTML=thresholds.map((v,i)=>'<button class="'+(i===idx?'active':'')+'" onclick="update('+v+')">'+v+(i===6?'+':'')+'</button>').join('')
+ $('action').innerHTML='<div class="eyebrow">С уровня '+thresholds[idx]+'</div><strong>'+actions[idx]+'</strong>'+['Против босса поставь рядом 3–4 громоотвода и стреляй в цель.','Сначала заморозь врага залпом. Отпусти Прицельный выстрел в момент идеального попадания.','Включи его при наличии 30 духа. Пока не найдёшь камень 5-го ранга, продолжай играть через молнии.','Первый камень 5-го ранга потрать на Ледяной выстрел, второй на Очередь. Убери Громоотвод.','Наложи метку на босса, заморозь его Ледяным выстрелом. Затем нажми Очередь и заряди Прицельный выстрел.','Активируй перед боем. Наложи метку, заморозь босса и используй Очередь с Прицельным выстрелом.','На боссе поставь вихрь, включи Льдистые стрелы и наложи метку. Заморозь цель Ледяным выстрелом. Нажми Очередь, затем Прицельный выстрел.'][idx]
+ let html=''
+ function gem(en,name,rank,stats,how,support=''){
+ html+='<div class="gem"><div class="row"><a href="https://poe2db.tw/ru/'+en.replaceAll(' ','_')+'" target="_blank">'+name+'</a><small>Ранг '+rank+'</small></div><small>'+en+' · '+stats+'</small><p>'+how+'</p>'+(support?'<div class="support">Цель по поддержкам · ставь по мере открытия<br>'+support+'</div>':'')+'</div>'}
+ if(lv<14){gem('Lightning Arrow','Стрела молнии',1,'4 ловк.','Основная атака по группам.','Возбуждение · Стихийное оружие I');gem('Lightning Rod','Громоотвод',1,'4 ловк.','Поставь у ног босса.','Средоточие · Стихийное оружие I')}
+ else gem('Ice Shot','Ледяной выстрел',5,'28 ловк.','Главная атака. В первую очередь улучшай этот камень.',lv<31?'Стихийное оружие I · Быстрые атаки I':'Стихийное оружие II · Укус льда II · Тяжёлые снаряды II · Разветвление')
+ if(lv>=6)gem('Snipe','Прицельный выстрел',3,'14 ловк.','Заряди и отпусти по замороженной цели.',lv<31?'Окно возможностей I · Разрастание I':'Стихийное оружие II · Средоточие · Концентрация стихий · Окно возможностей II · Тяжёлые снаряды II')
+ if(lv>=6&&lv<14)gem('Freezing Salvo','Замораживающий залп',3,'14 ловк.','Дай накопиться печатям. Примени перед Прицельным выстрелом.','Власть холода · Укус льда I')
+ if(lv>=14)gem('Barrage','Очередь',5,'28 ловк.','Активируй непосредственно перед Прицельным выстрелом.','Постоянный заряд')
+ if(lv>=10)gem('Herald of Ice','Вестник льда','4 · дух','13 ловк. и 13 инт.','Включи один раз. Удерживает 30 духа и взрывает разбитых врагов.',lv>=14?'Власть холода · Увеличенная область I':'')
+ if(lv>=22)gem('Freezing Mark','Морозная метка',7,'24 ловк. и 24 инт.','Накладывай перед заморозкой сильного противника.')
+ if(lv>=31)gem('Ice-Tipped Arrows','Льдистые стрелы',9,'57 ловк.','Применяй перед схваткой с редким врагом или боссом.')
+ if(lv>=41)gem('Tornado Shot','Вихрь стрел',11,'74 ловк.','Размести между собой и целью. Обновляй, когда исчезает.')
+ $('skills').innerHTML=html
+ $('up').textContent=idx<6?'Дальше, на '+thresholds[idx+1]+'-м уровне · '+actions[idx+1]:'Основная связка собрана. Повышай ранги поддержек по мере открытия, оставляя предыдущие до замены.'
+}
+update(lv)
 </script></html>
