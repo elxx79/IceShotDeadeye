@@ -3,21 +3,22 @@
 *{box-sizing:border-box}body{margin:0 auto;width:min(1240px,94%);background:#080e15;color:#edf4fc;font:16px/1.45 system-ui,sans-serif;--ice:#89e1f8;--gold:#ffcf80;--line:#283744;--dim:#aabbaC;--dim:#a4b7ca;color-scheme:dark}header{background:linear-gradient(90deg,#09121b 0%,#09121ba3 40%,transparent 75%),url(ice.webp) center 41%/cover;padding:28px 34px;border-radius:14px 14px 0 0;margin-top:22px;border:1px solid var(--line)}h1,h2{font:normal clamp(32px,4.2vw,56px)/1.2 Georgia;margin:7px 0}h2{font-size:26px;margin:0}small,.muted,footer{color:var(--dim);font-size:14px}small{display:block}b,a{color:var(--ice)}a{text-underline-offset:4px}button,input,select{font:inherit;color:inherit;accent-color:var(--ice)}button,select,input[type=number]{background:#152331;border:1px solid #35495c;border-radius:7px;padding:7px 11px}button,select,summary,input[type=range]{cursor:pointer}button:hover,button.active{background:#1b3947;color:var(--ice);border-color:#64bdd5}button:disabled{opacity:.42;cursor:default}summary{color:var(--ice)}.row,.control,footer{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.row,footer{justify-content:space-between}.panel,.control{background:#101923;border:1px solid var(--line);border-radius:13px;padding:22px;min-width:0}.control{padding:18px 24px;border-radius:0 0 14px 14px;gap:18px;border-top:0}.control input[type=number]{width:74px;font-size:21px;text-align:center;padding:3px;color:var(--ice);font-weight:bold}.control input[type=range]{flex:1;min-width:140px;width:100%}.control button{min-width:39px;font-size:20px;padding:4px}.control label{white-space:nowrap}main{display:grid;grid-template-columns:1.28fr 1fr;gap:18px;margin:18px 0;align-items:start}.eyebrow{font-size:12px;letter-spacing:2px;color:var(--gold);font-weight:650;text-transform:uppercase}.chart{position:relative;margin:16px 0 10px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:radial-gradient(ellipse at 50% 40%,#142c3e80,transparent 70%),radial-gradient(#253645 1px,transparent 1px) 0 0/24px 24px,#080f18}svg{display:block;width:100%;height:clamp(345px,34vw,440px);touch-action:none;cursor:grab}svg:active{cursor:grabbing}.zoom{position:absolute;top:10px;right:10px;display:flex;gap:4px}.zoom button{font-size:14px;background:#111e2a;padding:5px 10px}.stage{display:flex;gap:6px;margin-top:16px}.stage button{flex:1;font-size:14px;padding:6px 1px}.legend{display:flex;gap:15px;flex-wrap:wrap;font-size:13px;color:var(--dim)}.legend span:before{content:'●';color:var(--c);padding-right:5px}.focus{padding:15px 17px;border-radius:8px;background:#192934;border-left:3px solid var(--gold);margin:16px 0}.focus strong{display:block;margin:4px 0;font-size:18px}.gem{padding:14px 0 14px 30px;border-top:1px solid var(--line);position:relative}.gem:before{content:'';position:absolute;left:4px;top:21px;width:12px;height:12px;transform:rotate(45deg);background:linear-gradient(130deg,#d9ffff,#3c8aa9 55%,#143050);border:1px solid #91e8ff;box-shadow:0 0 10px #4ab6e43b}.gem a{text-decoration:none;font-weight:650;color:#edf4fc}.gem a:hover{text-decoration:underline}.gem p,details p{margin:6px 0;font-size:15px;color:#c2d0dc}.support{color:var(--ice);font-size:14px}.gem small{font-size:13px}.gem .row{gap:4px}.list button{display:flex;text-align:left;align-items:center;gap:10px;width:100%;padding:8px 0;border:none;border-bottom:1px solid var(--line);background:transparent;font-size:15px}.list button:hover{background:#152634}.list span{color:var(--gold);width:26px;text-align:center}.list small{margin-left:auto;white-space:nowrap}details{margin-top:14px}footer{margin:22px 0 35px}footer a{margin-right:15px}#up{color:var(--gold)}.next{font-size:14px;color:var(--ice)}.jump{display:flex;justify-content:space-between;gap:4px;flex-wrap:wrap;margin:15px 0}.jump button{font-size:14px;flex:1;padding:5px}.jump button.active{background:#214356}#note{margin:12px 0;color:#c9d6e1}#tree:fullscreen{background:#080f18}#tree:fullscreen svg{height:100vh}#tree:fullscreen #tip{display:block}#tip{display:none;position:absolute;bottom:15px;left:10px;background:#122334;padding:8px;pointer-events:none}
 @media(max-width:890px){main{grid-template-columns:1fr}.control input[type=range]{order:4;flex-basis:100%}.control{justify-content:space-between;gap:10px}header{background-position:63% 40%}.panel{padding:16px}}
 @media(max-width:580px){header{margin-top:10px;padding:75px 14px 14px;background:linear-gradient(0deg,#070e19 0%,#080d1680 58%,transparent),url(ice.webp) 83% 35%/cover}h1{font-size:31px}.control{padding:14px}.control label{font-size:14px}.control input[type=range]{order:0;flex-basis:100%}.panel{padding:14px}.legend{gap:8px;font-size:12px}.stage button{font-size:13px}.eyebrow{font-size:11px}h2{font-size:23px}main{gap:12px;margin:12px 0}.chart svg{height:320px}.zoom{top:5px;right:5px}.list button{font-size:14px}header small{color:#d4e4f0}}
+#map{position:relative;height:clamp(420px,40vw,550px)}#base{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.chart{background:radial-gradient(ellipse at 42% 42%,#1b2430,#090d14 83%)}.noNumbers .badge{display:none}.simple .ring{fill:#101b28}.zoom{background:#080f18c9;padding:4px;border-radius:8px}.zoom button{font-size:14px;padding:5px 8px}.zoom [aria-pressed=true]{color:var(--ice);border-color:#59889e}.zoom{flex-wrap:wrap;max-width:96%;justify-content:end}#tree:fullscreen #map{height:100vh}#map.far .badge{display:none}#map.far .ring{stroke-width:6}#map.far g[mask] path{vector-effect:non-scaling-stroke;stroke-width:2px}#map g[data-i]:hover .ring{stroke:white}#map .badge{pointer-events:none}@media(max-width:580px){#map{height:390px}.zoom button{font-size:12px;padding:5px}.zoom{gap:3px}}
 </style>
 <header><div class="eyebrow">Path of Exile 2 &nbsp; / &nbsp; 1.0</div><h1>Ледяной выстрел</h1><small>Охотница · Снайпер · Лук</small></header>
 <div class="control"><label for="lv">Мой уровень</label><div class="row"><button id="minus" aria-label="На уровень ниже">−</button><input id="lv" type="number" min="1" max="100" value="1"><button id="plus" aria-label="На уровень выше">+</button></div><input id="range" aria-label="Уровень персонажа" type="range" min="1" max="100" value="1"><label for="bonus">Очки за задания</label><select id="bonus"></select></div>
 <main><section class="panel"><div class="row"><h2>Дерево пассивок</h2><b id="pts"></b></div>
 <div class="muted" style="margin-top:8px">Этапы по очкам · кампания</div><div class="stage" id="stages"></div>
-<div class="chart" id="tree"><svg id="map" aria-label="Маршрут пассивных умений от старта Охотницы"></svg><div class="zoom"><button id="out" aria-label="Уменьшить">−</button><button id="in" aria-label="Увеличить">+</button><button id="fit">Вписать</button><button id="full" aria-label="На весь экран">⛶</button></div><div id="tip"></div></div>
+<div class="chart" id="tree"><canvas id="base" aria-hidden="true"></canvas><svg id="map" aria-label="Маршрут пассивных умений от старта Охотницы"></svg><div class="zoom"><button id="layer" aria-pressed="true">Фон</button><button id="numbers" aria-pressed="true">Номера</button><button id="whole">Всё дерево</button><button id="out" aria-label="Уменьшить">−</button><button id="in" aria-label="Увеличить">+</button><button id="fit">Вписать</button><button id="full" aria-label="На весь экран">⛶</button></div><div id="tip"></div></div>
 <div class="legend"><span style="--c:#8deaff">По уровню</span><span style="--c:#ffcf80">Следующее</span><span style="--c:#62788b">Позже</span></div>
-<div class="focus" id="point" aria-live="polite"></div><small>«Вписать» показывает весь этап. Нажми на узел для подсказки. Перетаскивай схему, меняй масштаб кнопками. Числа обозначают порядок траты очков.</small>
+<div class="focus" id="point" aria-live="polite"></div><small>«Вписать» показывает весь этап. Нажми на узел для подсказки. Двигай дерево мышью или пальцем, меняй масштаб колёсиком или кнопками. Отключи «Номера», чтобы рассмотреть иконки. Числа обозначают порядок траты очков.</small>
 <details open><summary>Крупные узлы этапа</summary><div id="route" class="list"></div></details>
 <details><summary>Как посчитать очки</summary><p>За каждый уровень после первого получаешь одно очко. В поле «Очки за задания» укажи, сколько дополнительных очков комплектов оружия ты уже получил. Каждая книга даёт два. Для этого маршрута трать их в общем дереве. Восхождение считается отдельно.</p><p>Автооценка предполагает по четыре очка к концу каждого акта. Проверь число в игре и выбери его вручную, если оно отличается.</p></details>
 <details><summary>Восхождение Снайпера</summary><p>После каждого испытания бери очередную специализацию. Очки восхождения в схему выше не входят.</p><ol><li>Специализация на дальности полёта снарядов · Point Blank</li><li>Нескончаемые боеприпасы</li><li>Порывы ветра</li><li>Призрачный снайпер</li></ol></details>
 </section>
 <section class="panel" id="gems"><div class="row"><h2>Камни для лука</h2><b id="lvl"></b></div><div id="jumps" class="jump"></div><div id="action" class="focus"></div><div id="skills"></div><p id="up"></p><details><summary>Как улучшать камни</summary><p>Уровень персонажа открывает доступ к умению. Чтобы вырезать его, нужен неогранённый камень указанного ранга или выше. Для Вестника нужен камень духа. Поддержки добавляй по порядку, когда хватает гнёзд и характеристик.</p><p>Сначала повышай уровень основной атаки и Прицельного выстрела. Если не хватает маны, отложи улучшение вспомогательных умений. Дополнительные гнёзда в первую очередь открой у Прицельного выстрела, затем у Ледяного.</p></details></section></main>
-<footer><span id="save">Уровень сохраняется в этом браузере</span><div><a href="https://guides.craftman.dev/poe2/1.0/builds/ice-shot-deadeye/" target="_blank">Дерево aer0</a><a href="https://poe2db.tw/ru/Skill_Gems" target="_blank">PoE2DB</a><a href="https://mobalytics.gg/poe-2/builds/ice-shot-deadeye-leveling-guide" target="_blank">Связки Fubgun</a></div></footer>
-<script>
+<footer><span id="save">Уровень сохраняется в этом браузере</span><div><a href="https://github.com/grindinggear/poe2-skilltree-export/releases/tag/1.0.0" target="_blank">Дерево и иконки © Grinding Gear Games</a><a href="https://guides.craftman.dev/poe2/1.0/builds/ice-shot-deadeye/" target="_blank">Дерево aer0</a><a href="https://poe2db.tw/ru/Skill_Gems" target="_blank">PoE2DB</a><a href="https://mobalytics.gg/poe-2/builds/ice-shot-deadeye-leveling-guide" target="_blank">Связки Fubgun</a></div></footer>
+<script src="tree-data.js"></script><script>
 const $=id=>document.getElementById(id)
 const points=[[0,319,184]], names=[["Отточенные инстинкты","Honed Instincts"],["Жестокие раны","Vile Wounds"],["Первобытное раздирание","Primal Sundering"],["Подчинение стихий","Harness the Elements"],["Скорость побега","Escape Velocity"],["Слепящий удар","Blinding Strike"],["Быстрая последовательность","Agile Succession"],["Штормовая волна","Storm Swell"],["Град","Hail"],["Катализ","Catalysis"],["Увечащий удар","Maiming Strike"],["Ускорение","Acceleration"],["Обречённый на страдания","Marked for Sickness"],["Метка смерти","Marked for Death"],["Пушистое оперение","Feathered Fletching"],["Грядущее бедствие","Coming Calamity"],["Глубокая заморозка","Deep Freeze"],["Кошачья ловкость","Catlike Agility"],["Быстрота","Blur"],["Бегущий за ветром","Kite Runner"]]
 function path(parent,s){for(let pair of s.split(' ')){points.push([parent,...pair.split(',').map(Number)]);parent=points.length-1}}
@@ -46,6 +47,54 @@ let lv=1,bonus='auto',budget,stage,selected,box,drag
 try{lv=Number(localStorage.bowLevel)||1;bonus=localStorage.bowBonus||'auto'}catch{}
 $('bonus').innerHTML='<option value="auto">Авто</option>'+Array.from({length:13},(_,i)=>'<option value="'+2*i+'">+'+2*i+'</option>').join('')
 $('bonus').value=bonus
+const atlas=window.passives, sprites=['skills.webp','frame.webp'].map(url=>{let img=new Image();img.onload=queuePaint;img.src=url;return img})
+const ru={'Projectile Damage':'Урон снарядов','Ailment Chance':'Шанс наложить состояние','Attribute':'Характеристика','Attack Damage':'Урон атак','Elemental Attack Damage':'Стихийный урон атак','Elemental Damage and Shock Chance':'Стихийный урон и шанс шока','Evasion':'Уклонение','Elemental Damage and Freeze Buildup':'Стихийный урон и накопление заморозки','Attack Speed':'Скорость атаки','Evasion Rating on Hit Recently':'Уклонение после недавнего попадания','Cold Penetration':'Пробивание сопротивления холоду','Empowered Attack Freeze Buildup':'Накопление заморозки улучшенными атаками','Attack Damage and Movement Speed':'Урон атак и скорость движения','Skill Speed':'Скорость умений','Mark Effect':'Эффект метки','Mark Duration':'Длительность метки','Bow Damage':'Урон лука','Bow Accuracy Rating':'Меткость с луком','Herald Damage':'Урон вестника','Attack Cold Damage':'Урон холодом от атак','Evasion and Reduced Movement Penalty':'Уклонение и снижение штрафа к скорости','Movement Speed':'Скорость передвижения','Projectile Speed':'Скорость снарядов'}
+const smallName=i=>ru[atlas?.labels[i]]||'Проходной узел'
+const segments=[],curves={},sizes=[14,22,32,22,36]
+if(atlas){
+ atlas.route.forEach((v,i)=>{let [x,y]=atlas.list[v];points[i][1]=x;points[i][2]=y})
+ for(let [a,b,r,s] of atlas.edges){
+ let [x,y]=atlas.list[a],[u,v]=atlas.list[b]
+ let path='M'+x+' '+y+(r?'A'+r+' '+r+' 0 0 '+s+' ':'L')+u+' '+v
+ segments.push([Math.min(x,u),Math.max(x,u),Math.min(y,v),Math.max(y,v),new Path2D(path)])
+ curves[a+':'+b]=curves[b+':'+a]=path
+ }
+}
+let paintId,showTree=!!atlas
+function queuePaint(){cancelAnimationFrame(paintId);paintId=requestAnimationFrame(paint)}
+function paint(){
+ if(!showTree||!box)return
+ let canvas=$('base'),w=$('map').clientWidth,h=$('map').clientHeight,d=Math.min(2,devicePixelRatio||1)
+ if(!w||!h)return;$('map').classList.toggle('far',Math.min(w/box[2],h/box[3])<.31)
+ canvas.width=w*d;canvas.height=h*d
+ let ctx=canvas.getContext('2d'),[x,y,bw,bh]=box,k=Math.min(w/bw,h/bh),cx=x+bw/2,cy=y+bh/2
+ ctx.setTransform(k*d,0,0,k*d,(w/2-cx*k)*d,(h/2-cy*k)*d)
+ let l=cx-w/(2*k)-80,t=cy-h/(2*k)-80,r=cx+w/(2*k)+80,b=cy+h/(2*k)+80
+ ctx.lineWidth=Math.max(2.5,1/k);ctx.strokeStyle='#756344'
+ for(let [x0,x1,y0,y1,seg] of segments)if(x1>l&&x0<r&&y1>t&&y0<b)ctx.stroke(seg)
+ let active=new Set(atlas.route.slice(0,end[stage]+1))
+ atlas.list.forEach(([u,v,f,type],i)=>{
+ if(u<l||u>r||v<t||v>b)return
+ let R=sizes[type],rad=R*.78
+ ctx.beginPath();ctx.arc(u,v,R*.86,0,Math.PI*2);ctx.fillStyle='#080b10';ctx.fill()
+ ctx.globalAlpha=active.has(i)?1:.73
+ if(type===4){ctx.strokeStyle='#bd9d65';ctx.lineWidth=3;ctx.stroke();ctx.globalAlpha=1;return}
+ if(sprites[0].naturalWidth)ctx.drawImage(sprites[0],...atlas.icons[f],u-rad,v-rad,2*rad,2*rad)
+ if(sprites[1].naturalWidth)ctx.drawImage(sprites[1],...atlas.rings[type],u-R,v-R,2*R,2*R)
+ ctx.globalAlpha=1
+ })
+}
+new ResizeObserver(queuePaint).observe($('map'))
+$('numbers').onclick=()=>{let on=$('tree').classList.toggle('noNumbers');$('numbers').setAttribute('aria-pressed',String(!on))}
+$('layer').onclick=()=>{showTree=!showTree;$('base').hidden=!showTree;$('layer').setAttribute('aria-pressed',String(showTree));$('tree').classList.toggle('simple',!showTree);queuePaint()}
+if(!atlas){$('layer').disabled=true;$('tree').classList.add('simple')}
+$('whole').onclick=()=>{box=[-3350,-3250,6680,6600];view()}
+$('map').addEventListener('wheel',e=>{
+ e.preventDefault();let rect=$('map').getBoundingClientRect(),k=Math.min(rect.width/box[2],rect.height/box[3]),dx=(e.clientX-rect.left-rect.width/2)/k,dy=(e.clientY-rect.top-rect.height/2)/k,f=e.deltaY>0?1.18:1/1.18
+ if(box[2]*f<155||box[2]*f>7900)return
+ zoom(f);box[0]+=dx*(1-f);box[1]+=dy*(1-f);view()
+},{passive:false})
+
 function auto(){return [14,28,42,52,60,66].filter(x=>lv>=x).length*4}
 function update(value){
  lv=Math.max(1,Math.min(100,Math.round(Number(value)||1)))
@@ -62,27 +111,32 @@ function showStage(i){
  stage=i;selected=Math.min(end[i],Math.max(start[i],budget+1))
  $('stages').innerHTML=end.map((e,j)=>'<button aria-label="Очки '+start[j]+'–'+e+'" class="'+(j===i?'active':'')+'" onclick="showStage('+j+')">'+start[j]+'–'+e+'</button>').join('')
  $('route').innerHTML=notable.map((v,j)=>v>=start[i]&&v<=end[i]?'<button onclick="focusPoint('+v+')"><span>'+v+'</span>'+names[j][0]+'<small>'+(v<=budget?'✓': 'ещё '+(v-budget))+'</small></button>':'').join('')
- draw();fit();if(i>0||innerWidth<580)focusPoint(selected)
+ focusPoint(selected)
 }
-function focusPoint(v){selected=v;draw();let [,x,y]=points[v],[,a,b]=points[points[v][0]],w=innerWidth<580?500:680;box=[(x+a-w)/2,(y+b-520)/2,w,520];view()}
+function focusPoint(v){selected=v;draw();let [,x,y]=points[v],[,a,b]=points[points[v][0]],w=innerWidth<580?500:680;box=[(x+a-w)/2+(v<=5?100:0),(y+b-520)/2+(v<=5?65:0),w,520];view()}
 function draw(){
  let arr=points.slice(0,end[stage]+1),lines='',dots=''
  arr.forEach(([p,x,y],i)=>{
  let [,px,py]=points[p],n=notable.indexOf(i),major=n>=0||!i||[68,85,93].includes(i),color=i<=budget?'#84e1f9':i===budget+1?'#ffcd79':'#63788d',r=major?24:15
- if(i)lines+='<line x1="'+px+'" y1="'+py+'" x2="'+x+'" y2="'+y+'" stroke="'+color+'" stroke-width="6" opacity=".8"/>'
- dots+='<g data-i="'+i+'" transform="translate('+x+' '+y+')" style="cursor:pointer"><title>'+(i?i+' · '+(n>=0?names[n][0]:major?'Гнездо самоцвета':'Проходной узел'):'Охотница')+'</title><circle r="'+(r+6)+'" fill="transparent" stroke="'+(i===selected?'white':major?color:'none')+'" stroke-width="2"/><circle r="'+r+'" fill="'+(i<=budget||i===budget+1?color:'#142333')+'" stroke="'+color+'" stroke-width="3"/><text text-anchor="middle" y="1" dominant-baseline="central" font-size="'+(major?24:19)+'" font-weight="700" fill="'+(i<=budget||i===budget+1?'#071421':'#d8e6f4')+'">'+(i||'◆')+'</text></g>'
+ let radius=!i?35:major?22:14
+ color=i<=budget?'#69e7ff':i===budget+1?'#ffc354':'#a0b0c5'
+ let curve=atlas&&curves[atlas.route[i]+':'+atlas.route[p]]||'M'+px+' '+py+'L'+x+' '+y
+ if(i)lines+='<path d="'+curve+'" stroke="#061119" stroke-width="10" fill="none"/><path d="'+curve+'" stroke="'+color+'" stroke-width="5.5" fill="none" '+(i>budget+1?'stroke-dasharray="10 5"':'')+'/>'
+ let label=!i?'Старт Охотницы':n>=0?names[n][0]:major?'Гнездо самоцвета':smallName(i)
+ dots+='<g data-i="'+i+'" transform="translate('+x+' '+y+')" style="cursor:pointer"><title>'+(i?i+' · ':'')+label+'</title><circle r="'+(radius+5)+'" fill="transparent" stroke="'+(i===selected?'white':'none')+'" stroke-width="2.5"/><circle class="ring" r="'+radius+'" fill="transparent" stroke="'+color+'" stroke-width="'+(i===budget+1?5:3)+'"/>'+(i?'<g class="badge" transform="translate('+(.68*radius)+' '+(-.8*radius)+')"><circle r="11.5" fill="'+color+'" stroke="#07111b" stroke-width="1.6"/><text y=".5" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="800" fill="#08101a">'+i+'</text></g>':'<text text-anchor="middle" y="2" dominant-baseline="central" font-size="28" fill="#92eaff">◆</text>')+'</g>'
  })
- $('map').innerHTML=lines+dots
- let i=selected,j=notable.indexOf(i),parent=points[i][0],next=notable.find(v=>v>=i),name=!i?'Старт Охотницы':j>=0?names[j][0]:[68,85,93].includes(i)?'Гнездо самоцвета':'Проходной узел'
+ let holes=arr.map(([,x,y],i)=>'<circle cx="'+x+'" cy="'+y+'" r="'+(!i?35:notable.includes(i)||[68,85,93].includes(i)?22:14)+'" fill="black"/>').join('')
+ $('map').innerHTML='<defs><mask id="cut" maskUnits="userSpaceOnUse" x="200" y="-1100" width="3000" height="3400"><rect x="200" y="-1100" width="3000" height="3400" fill="white"/>'+holes+'</mask></defs><g mask="url(#cut)">'+lines+'</g>'+dots
+ let i=selected,j=notable.indexOf(i),parent=points[i][0],next=notable.find(v=>v>=i),name=!i?'Старт Охотницы':j>=0?names[j][0]:[68,85,93].includes(i)?'Гнездо самоцвета':smallName(i)
  let title=(i?'Очко '+i+' · ':'')+name
  let detail=!i?'Начни от ромба и двигайся по цифрам.':(parent?'От узла №'+parent:'От старта Охотницы')+(parent!==i-1?' начни новую ветку.':' продолжай по линии.')+(j>=0?' '+names[j][1]+'.':next&&![68,85,93].includes(i)?' Цель — '+names[notable.indexOf(next)][0]+' (№'+next+').':'')
  $('point').innerHTML='<div class="eyebrow">'+(i===budget+1?'Следующее очко':i<=budget?'Доступно на этом уровне':'До узла ещё '+(i-budget))+'</div><strong>'+title+'</strong>'+detail+(budget>=93?'<p>Маршрут кампании завершён. Остаётся '+(budget-93)+' очк. сверх схемы. <a target="_blank" href="https://mobalytics.gg/poe-2/builds/ice-shot-deadeye">Отдельное дерево для карт</a> требует перераспределения.</p>':'')+'<div class="row" style="margin-top:10px"><button '+(i<=1?'disabled':'')+' onclick="step(-1)">Назад</button><button onclick="update(lv)">К моему очку</button><button '+(i===93?'disabled':'')+' onclick="step(1)">Далее</button></div>'
  $('tip').textContent=title
 }
 function step(d){let v=selected+d;if(v>end[stage]||v<start[stage])showStage(end.findIndex(x=>x>=v));focusPoint(v)}
-function view(){$('map').setAttribute('viewBox',box.join(' '))}
+function view(){$('map').setAttribute('viewBox',box.join(' '));queuePaint()}
 function fit(){let a=points.slice(0,end[stage]+1),xs=a.map(q=>q[1]),ys=a.map(q=>q[2]),x=Math.min(...xs),y=Math.min(...ys);box=[x-65,y-105,Math.max(...xs)-x+130,Math.max(...ys)-y+175];view()}
-function zoom(f){if(box[2]*f<220||box[2]*f>5500)return;let [x,y,w,h]=box;box=[x+w*(1-f)/2,y+h*(1-f)/2,w*f,h*f];view()}
+function zoom(f){if(box[2]*f<155||box[2]*f>7900)return;let [x,y,w,h]=box;box=[x+w*(1-f)/2,y+h*(1-f)/2,w*f,h*f];view()}
 $('map').onpointerdown=e=>{drag=[e.clientX,e.clientY,...box,e.target.closest('g')?.dataset.i];$('map').setPointerCapture(e.pointerId)}
 $('map').onpointermove=e=>{if(!drag)return;let [x,y,a,b,w,h]=drag,k=Math.max(w/$('map').clientWidth,h/$('map').clientHeight);box=[a+(x-e.clientX)*k,b+(y-e.clientY)*k,w,h];view()}
 $('map').onpointerup=e=>{if(drag&&drag[6]!=null&&Math.hypot(e.clientX-drag[0],e.clientY-drag[1])<6){selected=+drag[6];draw()}drag=null}

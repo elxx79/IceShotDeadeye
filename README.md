@@ -12,11 +12,12 @@
 
 ## Данные
 
-- Патч 1.0, декабрь 2026 года. [Маршрут кампании aer0 в изложении Craftman](https://guides.craftman.dev/poe2/1.0/builds/ice-shot-deadeye/) охватывает 93 очка. Порядок проходных узлов внутри этапов адаптирован для пошагового просмотра. Остальные ветки игры не показаны.
+- Патч 1.0, декабрь 2026 года. [Маршрут кампании aer0 в изложении Craftman](https://guides.craftman.dev/poe2/1.0/builds/ice-shot-deadeye/) охватывает 93 очка. Порядок проходных узлов внутри этапов адаптирован для пошагового просмотра. На фоне показано основное дерево Охотницы с соседними ветками. Нажмите «Всё дерево» для обзора или «Номера», чтобы открыть иконки.
+- Координаты, связи, рамки и иконки взяты из [официального экспорта Grinding Gear Games 1.0.0](https://github.com/grindinggear/poe2-skilltree-export/releases/tag/1.0.0). Подсветка маршрута нанесена отдельным слоем.
 - [PoE2DB](https://poe2db.tw/ru/Ice_Shot) — русские названия и требования камней.
 - [Fubgun](https://mobalytics.gg/poe-2/builds/ice-shot-deadeye-leveling-guide) и [ARPG Life](https://arpg-life.ru/poe2/poe2-builds/ledyanoj-vystrel-snajper/) — варианты связок.
 - [Награды за задания](https://mgn.gg/poe2/passive-points-calculator).
 
-Для локального запуска откройте index.html рядом с ice.webp. Сборка и установка зависимостей не нужны.
+Для локального запуска откройте index.html рядом с ice.webp, frame.webp, skills.webp и tree-data.js. Сборка и установка зависимостей не нужны.
 
 Неофициальный фанатский проект. Path of Exile 2 принадлежит Grinding Gear Games.
